@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy — Snore Profile</title>
-  <meta name="description" content="Privacy policy for the Snore Profile Android app. Recordings and sleep statistics stay on your phone.">
+  <meta name="description" content="Privacy policy for the Snore Profile Android app. Recordings, sleep statistics, and optional wearable readings stay on your phone.">
   <style>
     :root {
       --ink: #142033;
@@ -92,80 +92,89 @@
     <div class="wrap">
       <h1>Privacy policy</h1>
       <p>Snore Profile for Android</p>
-      <p class="date">Effective date: 23 November 2026</p>
+      <p class="date">Effective date: 29 December 2026</p>
     </div>
   </header>
   <main>
     <section>
       <h2>Who this policy covers</h2>
-      <p>This policy describes how the Android app <strong>Snore Profile</strong> handles information. It applies to the app distributed under the package name <strong>com.snoreprofile.app</strong>.</p>
-      <p class="meta">Developer: ADIV<br>Contact: <a href="mailto:michaelady10@gmail.com">michaelady10@gmail.com</a></p>
+      <p>Snore Profile is an Android app that tracks a night of sleep on the phone you install it on. This policy describes what stays on that phone and what leaves it. It applies to the app distributed under the package name <strong>com.snoreprofile.app</strong>.</p>
+      <p class="meta">Last updated: 29 December 2026<br>Contact: <a href="mailto:adrian-voinea@outlook.com">adrian-voinea@outlook.com</a></p>
     </section>
 
     <section>
-      <h2>Information the app collects and processes</h2>
-      <p>Snore Profile processes the following information on your phone:</p>
+      <h2>Who this is for</h2>
+      <p>The app is for adults using their own phone. It is not directed at children.</p>
+    </section>
+
+    <section>
+      <h2>Data that stays on your phone</h2>
+      <p>When you start a night, the app can store on the device:</p>
       <ul>
-        <li><strong>Snore audio recordings</strong> captured through the microphone while you are using a sleep or test session.</li>
-        <li><strong>Sleep and snore statistics</strong> derived from those recordings, such as scores, timelines, notes, and similar session details you enter or the app calculates.</li>
-        <li><strong>Device or crash data</strong> the app itself records, if any.</li>
+        <li>Short snore and apnea audio clips (not a full-night recording)</li>
+        <li>A timeline of sound level and movement used to draw the sleep graph</li>
+        <li>Sleep stats, a snore score, notes, and a rest rating you type</li>
+        <li>Settings such as alarm time, lullaby, microphone gain, vibration, how long clip audio is kept, and which wearables you turn on</li>
+        <li>If you turn wearables on: sleep stages from Google Health Connect, and heart rate and watch movement from a Wear OS watch, for that night</li>
       </ul>
+      <p>This information is stored in the app’s private storage. Clip files and the sleep database, including wearable readings, are excluded from Android backup and device-to-device transfer.</p>
+      <p>Snore Profile does not require an account. It does not ask for your name, email, contacts, location, or photos.</p>
     </section>
 
     <section>
-      <h2>Where that information stays</h2>
-      <p>All of this data is stored and processed only on your phone. It never leaves the device. Nothing is uploaded to any server.</p>
-      <p>The app does not send recordings, statistics, or other app data over the internet. It does not request the Android internet permission, and it has no account, cloud sync, or remote processing.</p>
+      <h2>Wearables</h2>
+      <p>Wearables are off unless you turn them on under Wearables. You can use Google Health Connect, Wear OS, or both.</p>
+      <p>Google Health Connect: after a night ends, the app reads the sleep sessions and sleep stages that other apps have already stored in Google Health Connect for that time window. Those apps can include Google Fit–era apps, Pixel Watch, Fitbit, Samsung Health, Garmin, Oura, and Withings. Snore Profile does not use the deprecated Google Fit API. It does not write data back to Google Health Connect. You choose the permission in Health Connect, and you can leave it off.</p>
+      <p>Wear OS: if you install Snore Profile on a watch from the same Play listing, the watch sends live heart rate and a movement level to this phone while a night is recording. The phone starts and stops that stream with the recording. The transfer stays between your watch and your phone. It is not uploaded.</p>
+      <p>Wearable readings stay in the on-device night database. Deleting the night deletes them. Uninstalling the app removes them.</p>
     </section>
 
     <section>
-      <h2>Sharing and sale</h2>
-      <p>No data is shared with or sold to any third party. That includes analytics, advertising, and crash-reporting services. Snore Profile does not include those services.</p>
+      <h2>Microphone and motion sensor</h2>
+      <p>The microphone is used only to detect snoring-like sound and possible quiet pauses, and to save the short clips above. Listening runs in a foreground service you start yourself, with a notification, including while the screen is off.</p>
+      <p>The accelerometer is used as a movement signal for the sleep-graph estimate. It is not used to track where you are.</p>
+    </section>
+
+    <section>
+      <h2>What we do not do</h2>
+      <ul>
+        <li>We do not upload recordings, sleep stats, wearable readings, or settings.</li>
+        <li>We do not sell or share personal data with advertisers or data brokers.</li>
+        <li>The app has no network permission and no analytics SDK.</li>
+        <li>We do not use the microphone for advertising.</li>
+      </ul>
+      <p>The developer does not receive the audio or the sleep graph. There is no server for this app.</p>
+    </section>
+
+    <section>
+      <h2>Notifications, wake lock, and vibration</h2>
+      <p>Notifications tell you that a night is in progress and can show the smart alarm. A partial wake lock keeps the listening session running while you sleep. Vibration can pulse after sustained snoring and can be used by the alarm. You can turn snore vibration off in Recording options.</p>
+      <p>The smart alarm is timed inside the running night. The app does not schedule exact alarms with the system alarm clock.</p>
     </section>
 
     <section>
       <h2>How long data is kept</h2>
-      <p>Data is kept only on the device until you delete it in the app or uninstall the app. Uninstalling Snore Profile removes all app data from the phone.</p>
+      <p>Clip audio is kept until you delete the night, unless you choose auto-delete (7, 30, or 90 days) in Recording options. Auto-delete removes clip audio only. Scores, charts, and notes stay. Starring a clip keeps that audio.</p>
+      <p>Delete a night from its results screen to remove that night’s score, notes, and recordings from the phone. Uninstalling the app removes the app’s private storage.</p>
     </section>
 
     <section>
-      <h2>Security</h2>
-      <p>Data stays in the app’s private local storage on the device, protected by Android’s app sandbox. Other apps cannot read that storage in normal use.</p>
+      <h2>Not a medical device</h2>
+      <p>Sleep phases and apnea counts are estimates. They are not a diagnosis, not a sleep study, and not medical advice.</p>
     </section>
 
     <section>
-      <h2>How to delete your data</h2>
-      <p>You can remove Snore Profile data in any of these ways:</p>
-      <ul>
-        <li>Delete recordings and other data inside the app.</li>
-        <li>Clear the app’s data in Android Settings (Apps, then Snore Profile, then Storage, then Clear data).</li>
-        <li>Uninstall the app. Uninstalling removes the app’s stored data from the device.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Permissions</h2>
-      <p>The microphone permission is used only to detect and record snoring (and the related sleep sounds the app measures) during a session you start. The app does not use the microphone for advertising, identification, or any purpose other than that on-device detection and recording.</p>
-      <p>The app may also ask to show notifications, run a foreground microphone service while a night is in progress, keep the processor awake during monitoring, and vibrate. Those permissions support overnight recording on the phone. They are not used to send data off the device.</p>
-    </section>
-
-    <section>
-      <h2>Children’s privacy</h2>
-      <p>Snore Profile is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided information through the app, contact us and delete the app data from that device using the steps above.</p>
-    </section>
-
-    <section>
-      <h2>Changes to this policy</h2>
-      <p>We may update this policy from time to time. When we do, we will change the effective date at the top of this page. The updated policy applies from that date. Please review this page occasionally.</p>
+      <h2>Changes</h2>
+      <p>If this policy changes, the updated text will be posted at the same address with a new date.</p>
     </section>
 
     <section>
       <h2>Contact</h2>
-      <p>Questions about this policy or about Snore Profile can be sent to the developer, ADIV, at <a href="mailto:michaelady10@gmail.com">michaelady10@gmail.com</a>.</p>
+      <p>Questions about this policy: <a href="mailto:adrian-voinea@outlook.com">adrian-voinea@outlook.com</a></p>
     </section>
   </main>
   <footer>
-    Snore Profile · com.snoreprofile.app · Effective date: 23 November 2026
+    Snore Profile · com.snoreprofile.app · Effective date: 29 December 2026
   </footer>
 </body>
 </html>
